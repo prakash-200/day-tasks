@@ -1,0 +1,126 @@
+<div class="landing-container animate-fade-in">
+  <!-- Grid Overlay Background -->
+  <div class="grid-overlay"></div>
+  
+  <!-- Top Navigation -->
+  <header class="header">
+    <div class="logo-container">
+      <span class="logo-icon">&lt;/&gt;</span>
+      <span class="logo-text">beyond_syntax</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#" class="nav-link" (click)="$event.preventDefault()">Contact</a>
+      <a href="#" class="nav-link" (click)="$event.preventDefault()">Support <span class="heart">❤️</span></a>
+      <a routerLink="/login" class="login-btn">Login</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="hero-section">
+      <!-- Left Content -->
+      <div class="hero-left">
+        <div class="badge animate-fade-in-up">
+          <span class="badge-icon">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 22h20L12 2z" fill="var(--primary-purple)"/>
+            </svg>
+          </span>
+          <span class="badge-text">LEARNING PLATFORM</span>
+        </div>
+        
+        <h1 class="hero-title animate-fade-in-up">
+          Code Today <br>
+          <span class="text-gradient-purple">Build Tomorrow</span>
+        </h1>
+        
+        <p class="hero-description animate-fade-in-up">
+          Break free from overwhelming syntax confusion. Step into a clean, project-driven learning space built to help you write real code, ship products confidently, and accelerate your growth.
+        </p>
+        
+        <div class="hero-actions animate-fade-in-up">
+          <button routerLink="/signup" class="btn btn-primary">
+            <span class="btn-icon">▶</span> Browse Courses
+          </button>
+          <button routerLink="/signup" class="btn btn-secondary">
+            <span class="btn-icon">🚀</span> Start Learning Free
+          </button>
+        </div>
+      </div>
+      
+      <!-- Right Content: Code Editor Mockup -->
+      <div class="hero-right animate-scale-in">
+        <div class="editor-card">
+          <!-- Header Bar -->
+          <div class="editor-header">
+            <div class="editor-tabs">
+              <div class="editor-tab active">
+                <span class="tab-icon ts-icon">ts</span>
+                <span class="tab-name">myFuture.ts</span>
+              </div>
+              <div class="editor-tab">
+                <span class="tab-icon js-icon">js</span>
+                <span class="tab-name">portfolio.config.js</span>
+              </div>
+            </div>
+            <div class="editor-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+          
+          <!-- Editor Content -->
+          <div class="editor-content">
+            <div class="line">
+              <span class="line-num">1</span>
+              <span class="keyword">import</span> {{ '{' }} <span class="variable">Skills</span>, <span class="variable">Confidence</span> {{ '}' }} <span class="keyword">from</span> <span class="string">"beyond-syntax"</span>;
+            </div>
+            <div class="line">
+              <span class="line-num">2</span>
+              <span class="keyword">const</span> <span class="variable">developer</span> = <span class="keyword">new</span> <span class="type">Student</span>({{ '{' }} <span class="property">name</span>: <span class="string">'You'</span> {{ '}' }});
+            </div>
+            <div class="line highlight">
+              <span class="line-num">3</span>
+              <span class="keyword">await</span> <span class="variable">developer</span>.<span class="method">unlockMastery</span>([<span class="string">"Build Projects"</span>, <span class="string">"Skip Theory Loops"</span>]);
+            </div>
+            <div class="line">
+              <span class="line-num">4</span>
+              <span class="comment">// Real-time deployment execution feedback</span>
+            </div>
+            <div class="line">
+              <span class="line-num">5</span>
+              <span class="keyword">if</span> (<span class="variable">developer</span>.<span class="property">isReadyToGrow</span>) {{ '{' }}
+            </div>
+            <div class="line">
+              <span class="line-num">6</span>
+              &nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"Ship Production Apps 🚀"</span>;
+            </div>
+            <div class="line">
+              <span class="line-num">7</span>
+              {{ '}' }}
+            </div>
+          </div>
+          
+          <!-- Console Output -->
+          <div class="editor-console">
+            <div class="console-header">
+              <span class="console-title">SUCCESS CONSOLE</span>
+              <span class="console-live"><span class="live-dot"></span> Live</span>
+            </div>
+            <div class="console-body">
+              <div class="console-row">
+                <span class="check-icon">✓</span>
+                <span class="console-msg">Module 01 Completed</span>
+                <span class="console-time">Just now</span>
+              </div>
+              <div class="console-promo">
+                Level Up: You are building strong project foundations!
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
